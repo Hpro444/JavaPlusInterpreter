@@ -1,0 +1,48 @@
+# Nested if
+
+num a = 5;
+num b = 3;
+bool isTrue = true;
+
+if (a > b) {
+    if (b > 0) {
+        num nestedVar = 10;
+        print(nestedVar);
+    }
+}
+else {
+    num otherVar = 20;
+    print(otherVar);
+}
+
+
+# Testing if the else block works in outer if
+b = 7;
+if (a > b) {
+    if (b > 0) {
+        num nestedVar = 10;
+        print(nestedVar);
+    }
+}
+else {
+    num otherVar = 15;
+    print(otherVar);
+}
+
+
+# Testing if the else block works in the inner if
+b = -4;
+if (a > b) {
+    if (b > 0) {
+        num nestedVar = 10;
+        print(nestedVar);
+    }
+    else{
+        num nestedVar = 20;
+        print(nestedVar);
+    }
+}
+else {
+    num otherVar = 15;
+    print(otherVar);
+}

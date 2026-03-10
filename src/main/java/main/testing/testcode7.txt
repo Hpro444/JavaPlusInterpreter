@@ -1,0 +1,8 @@
+# Do-while loop
+
+num b = 3;
+
+do {
+    b = b - 1;
+    print(b);
+} while (b > 0);

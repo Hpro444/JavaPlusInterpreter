@@ -1,0 +1,8 @@
+# Variable declarations
+
+num a = 5;
+num b;
+bool isTrue = true;
+num name;
+num arr[5];
+# num matrix[3][3];

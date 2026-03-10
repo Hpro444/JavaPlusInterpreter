@@ -1,0 +1,10 @@
+# Scan single and multiple variables
+
+num a;
+num b;
+
+scan(a);
+scan(b);
+
+print(a);
+print(b);

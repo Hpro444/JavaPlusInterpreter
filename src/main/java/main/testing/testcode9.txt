@@ -1,0 +1,14 @@
+# Function declaration
+bool greet(num userId) {
+    print(userId);
+    ret true;
+}
+
+num add(num x, num y) {
+    ret x + y;
+}
+
+# Function calls
+num result = add(2, 3);
+print(result);
+bool status = greet(123);

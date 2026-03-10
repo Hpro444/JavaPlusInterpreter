@@ -1,0 +1,17 @@
+num a = 5;
+num b;
+bool isTrue = true;
+num name;
+num arr[5];
+
+# Simple FOR loop
+for (num i = 0; i < 5; i = i + 1) {
+    print(i);
+}
+
+print(555);
+
+# Complex for loop
+for (num x = 0; x < 10 and a == 5; x = x + 2) {
+    print(x);
+}

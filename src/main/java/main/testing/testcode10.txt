@@ -1,0 +1,18 @@
+# Array declarations and assignment
+num arr[10];
+arr[3] = 7;
+print(arr[3]);
+
+num b[4];
+b[0] = 6;
+b[1] = 7;
+b[2] = 8;
+b[3] = 9;
+
+print(b[0]);
+print(b[1]);
+print(b[2]);
+print(b[3]);
+
+
+

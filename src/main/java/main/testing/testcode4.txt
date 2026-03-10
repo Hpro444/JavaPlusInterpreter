@@ -1,0 +1,30 @@
+# Simple if
+
+num a = 5;
+num b = 2;
+bool isTrue = true;
+num name;
+num arr[5];
+
+if (a > b) {
+    print(a);
+}
+
+
+# If-else
+if (a > b) {
+    print(a);
+}
+else {
+    print(b);
+}
+
+b = 9;
+
+# If-else
+if (a > b) {
+    print(a);
+}
+else {
+    print(b);
+}
